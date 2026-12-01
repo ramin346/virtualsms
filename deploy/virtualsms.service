@@ -1,0 +1,17 @@
+[Unit]
+Description=VirtualSMS bot and independent web shop
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/virtualsms/current
+EnvironmentFile=%h/.local/share/virtualsms/.env
+Environment=DATA_DIR=%h/.local/share/virtualsms/data
+ExecStart=%h/.local/share/virtualsms/current/.venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

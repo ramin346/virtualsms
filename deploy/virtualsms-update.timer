@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for VirtualSMS update requests
+
+[Timer]
+OnBootSec=15s
+OnUnitInactiveSec=15s
+AccuracySec=5s
+
+[Install]
+WantedBy=timers.target

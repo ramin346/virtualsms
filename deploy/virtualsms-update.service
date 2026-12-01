@@ -1,0 +1,8 @@
+[Unit]
+Description=Install a published VirtualSMS release on owner request
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/virtualsms/update.sh
+UMask=0077
+TimeoutStartSec=10min
